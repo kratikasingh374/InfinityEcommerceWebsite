@@ -1,0 +1,34 @@
+.front{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+}
+
+#offerImg {
+    width: 100%;
+    height:auto;
+}
+.frontImage{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+#OuterBox{
+    width: 100%;
+    height:auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.InnerBox{
+    width: 100%;
+    height: 200px;
+    display: flex;
+    border: 2px solid black;
+    border-radius: 5px;
+}

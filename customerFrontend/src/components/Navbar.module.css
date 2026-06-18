@@ -1,0 +1,272 @@
+/* ================== BASE ================== */
+
+.navbar{
+  position: sticky;
+  top: 0;
+  width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #A755C2;
+    color: #fff;
+    border-bottom: 2px solid #fff;
+}
+
+/* ================== LOGO ================== */
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logoImage{
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.imageofLogo{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+.logoName{
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* ================== MAIN ================== */
+
+.main{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* ================== SEARCH ================== */
+
+.searchSection{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+margin-left: 10px;
+}
+
+.searchBar{
+  height: 35px;
+  width: 250px;
+  border-radius: 25px;
+  border: none;
+  padding: 10px;
+}
+
+.searchBar:focus {
+  outline: none;
+  box-shadow: 0 0 5px #A755C2;
+}
+
+.searchButton {
+    height: 35px;
+    width: 55px;
+    border-radius: 25px;
+    background-color: #fff;
+    color: #A755C2;
+    border: 2px solid #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.searchButton:hover {
+    background-color: #A755C2;
+    color: #fff;
+    /* transform: scale(1.05); */
+}
+
+/* ================== ICON SECTION ================== */
+
+.iconSection {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.iconBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  font-size: 12px; font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.iconBox:hover {
+  transform: scale(1.2);
+  text-shadow: 0 0 8px #ffffff;
+}
+
+.iconBox span {
+  margin-top: 3px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ================== LINKS ================== */
+
+.links{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    padding: 0;
+}
+
+.links li a {
+  color: #fff;
+  font-weight: 500;
+  text-decoration: none;
+  transition:all 0.3s ease;
+  display: inline-block;
+}
+
+.links li a:hover {
+  text-shadow: 0 0 8px #fffdfd;  
+  transform: scale(1.2);
+}
+
+/* Mobile hidden links */
+.mobileLink{
+  display: none;
+}
+
+/* ================== MENU ICON ================== */
+
+.menuIcon {
+  display: none;
+  cursor: pointer;
+}
+
+/* ================== MOBILE ================== */
+
+@media (max-width: 720px) {
+
+  .navbar {
+    padding: 10px;
+    position: relative; /* important for dropdown positioning */
+  }
+
+  /* ================== LOGO ================== */
+
+  .logo{
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .logoName{
+    font-size: 12px;
+  }
+
+  .logoImage{
+    height: 35px;
+    width: 35px;
+  }
+
+  /* ================== MAIN ================== */
+
+  .main{
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  /* ================== SEARCH ================== */
+
+  .searchSection{
+    flex: 1;
+    margin-left: 40px;
+  }
+
+  .searchBar{
+    width: 100%;
+    height: 30px;
+    font-size: 14px;
+  }
+
+  .searchButton{
+    height: 30px;
+    width: 55px;
+  }
+
+  /* ================== ICONS ================== */
+
+  .iconSection{
+    display: none;
+  }
+
+  /* ================== MENU ICON ================== */
+
+  .menuIcon{
+    display: block;
+    margin-left: auto;
+    cursor: pointer;
+  }
+
+  /* ================== DROPDOWN ================== */
+
+  .links{
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 2px;
+    width: 100%;
+    background-color: #fff;
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    z-index: 1000;
+  }
+
+  .showMenu{
+    display: flex;
+  }
+
+  /* ================== LINKS STYLE ================== */
+
+  .links li{
+    width: 100%;
+  }
+
+  .links li a{
+    display: block;
+    width: 100%;
+    color: #000;
+    background-color: #fff;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    transition: 0.3s;
+    margin-bottom: 8px;
+    font-weight: 500;
+  }
+
+  .links li:last-child a{
+    margin-bottom: 0;
+  }
+
+  .links li a:hover{
+    background-color: #A755C2;
+    color: #fff;
+    border-color: #A755C2;
+  }
+
+  /* ================== MOBILE EXTRA LINKS ================== */
+
+  .mobileLink{
+    display: block;
+  }
+}
